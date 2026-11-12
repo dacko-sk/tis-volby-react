@@ -119,6 +119,14 @@ export const labels = {
             'Celkové výdavky kandidátov',
             'Total candidates spending',
         ],
+        candidateSpending: [
+            'Priebežné výdavky kandidáta',
+            'Candidate spending',
+        ],
+        noData: [
+            'Neevidujeme transparentný účet kandidáta',
+            'Transparent account of the candite is unknown',
+        ],
     },
     all: ['Zobraziť všetko', 'Show all'],
     analyses: {
@@ -419,6 +427,10 @@ export const labels = {
             [atc.bad]: ['netransparentná', 'Non-transparent'],
             [atc.unknown]: ['N/A'],
         },
+        disclaimer: [
+            'Do hodnotenia transparentnosti prezidentských kandidátov bolo zaradených šesť kampaní, ktorých celkové výdavky ku dňu hodnotenia (12.3.) prekročili minimálnu hranicu 20-tisíc eur. Kampane zvyšných piatich kandidátov nebolo možné kvôli ich nízkej intenzite adekvátne zhodnotiť a porovnať.',
+            'We evaluated 6 campaigns whose total expenses by the date of evaluation (March 12th) exceeded € 20,000. We were not able to evaluate campaigns of the remaining 5 candidates properly due to low intensity.',
+        ],
     },
     assetDeclarations: {
         assets: ['Majetky', 'Assets'],
@@ -734,6 +746,7 @@ export const labels = {
         ],
         uniqeDonors: ['Počet unikátnych darcov', 'Number of unique donors'],
         updated: ['Naposledy aktualizované', 'Last updated on'],
+        uniqueDonors: ['Počet unikátnych darcov', 'Number of unique donors'],
     },
     contact: ['Kontakt', 'Contact'],
     cookies: {
@@ -1373,6 +1386,11 @@ export const labels = {
                 'Počet reklám jednotlivých profilov strany',
                 'Number of ads of party individual profiles',
             ],
+            candidateDisclaimer: [
+                'Počet reklám kandidáta od 1. novembra 2023.',
+                'Amount of candidate ads since November 1, 2023.',
+            ],
+            title: ['Počet reklám', 'Amount of ads'],
         },
         google: {
             disclaimer: [
@@ -1407,6 +1425,10 @@ export const labels = {
                     'Profily strany s výdavkami na reklamu nad 100 €',
                     'Profiles of the party with advertising expenses exceeding 100 €',
                 ],
+                title: [
+                    'Kandidáti s výdavkami na reklamu nad 100 €',
+                    'Candidates with advertising expenses exceeding 100 €',
+                ],
             },
             title: ['Google'],
             topTitle: ['Top 10 Google kampaní', 'Top 10 Google campaigns'],
@@ -1417,6 +1439,10 @@ export const labels = {
             totalSpendingTitle: [
                 'Výdavky na Google reklamu',
                 'Advertising expenses in Google',
+            ],
+            totalCandidateDisclaimer: [
+                'Súčet výdavkov kandidáta na politickú reklamu uverejnenú prostredníctvom služieb Google Ads a Google Display & Video 360 od 1. novembra 2023.',
+                `Sum of candidate's advertising expenses on Google Ads and Google Display & Video 360 platforms exceeded 100 € since November 1, 2023.`,
             ],
         },
         meta: {
@@ -1568,6 +1594,10 @@ export const labels = {
                 'Výdavky na Meta reklamu',
                 'Advertising expenses in Meta',
             ],
+            totalCandidateDisclaimer: [
+                'Súčet výdavkov na politickú reklamu na sociálnych sieťach platformy Meta. Započítane sú všetky profily kandidáta, ktorých výdavky od 1. novembra 2023 alebo týždňové výdavky od začiatku kampane 9. januára 2024 presiahli 100 €.',
+                'Sum of advertising expenses on social networks of Meta. Includes Meta profiles of the candidate whose advertising expenses from November 1, 2023 or weekly expenses from the beginning of campaign on January 9, 2024 exceeded 100 €',
+            ],
         },
         noAccounts: [
             'Hľadanému výrazu nezodpovedá žiaden online účet.',
@@ -1584,6 +1614,11 @@ export const labels = {
             'Zistiť viac o online kampani',
             'Learn more about Online Campaigns',
         ],
+        topDisclaimer: [
+            'Zobrazení sú len kandidáti, ktorých týždenné výdavky na online reklamu na platformách Meta alebo Google presahujú 100 €.',
+            'Includes candidates whose weekly advertising expenses on Meta or Google platforms are higher than 100 €.',
+        ],
+        topTitle: ['Top 10 online kampaní', 'Top 10 online campaigns'],
     },
     disclaimerAccount: [
         'Príjmy aj výdavky sú očistené o vrátené platby.',
@@ -1592,6 +1627,29 @@ export const labels = {
     nie: ['nie', 'no'],
     online: {
         navTitle: ['Online'],
+    },
+    candidates: {
+        assets: ['Majetkové priznania', 'Assets'],
+        campaign: ['Informácie o kampani', 'Campaign details'],
+        info: [
+            ['kandidát odstúpil', 'postúpil do 2. kola', 'víťaz volieb'],
+            [
+                'candidate resigned',
+                'advanced to the 2nd round',
+                'elections winner',
+            ],
+        ],
+        funding: ['Účet', 'Account'],
+        monitoring: [
+            'Monitorujeme týchto kandidátov',
+            'We monitor the following candidates',
+        ],
+        navTitle: ['Kandidáti', 'Candidates'],
+        noResults: [
+            'Hľadanému výrazu nezodpovedá žiaden kandidát.',
+            'No candidate matches the search query.',
+        ],
+        overview: ['Prehľad', 'Overview'],
     },
 };
 
