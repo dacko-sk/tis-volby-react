@@ -125,7 +125,7 @@ const subsiteOverrides = {
                     ],
                     partiesTitle: [
                         'Rozsah výdavkov všetkých profilov politickej strany od 10. februára 2024',
-                        'Advertising expenses range of all profiles of the from February 10, 2024',
+                        'Advertising expenses range of all profiles of the party from February 10, 2024',
                     ],
                     partyAccountsTitle: [
                         'Najviac inzerujúce profily strany od začiatku kampane',
@@ -223,7 +223,7 @@ const subsiteOverrides = {
                     },
                     {
                         name: [
-                            'Zapájanie, podporovateľov, členov a kandidátov do financovania kampane',
+                            'Zapájanie podporovateľov, členov a kandidátov do financovania kampane',
                             'Campaign diversity',
                         ],
                         desc: [
