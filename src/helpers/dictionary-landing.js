@@ -1218,6 +1218,22 @@ export const labels = {
             'Hľadanému výrazu nezodpovedá žiadna zo strán, ktoré kandidujú v parlamentných voľbách 2023.',
             'No party in 2023 elections matches the search query.',
         ],
+        candidatesList: ['Kandidátna listina', 'Candidates list'],
+        extendedAssets: [
+            'Rozšírené majetkové priznanie lídra',
+            'Extended assets declaration of leader',
+        ],
+        info: ['Informácie o kampani', 'Campaign details'],
+        funding: ['Účet', 'Account'],
+        monitoring: [
+            'Monitorujeme tieto strany',
+            'We monitor the following parties',
+        ],
+        noResults: [
+            'Hľadanému výrazu nezodpovedá žiadna strana.',
+            'No party matches the search query.',
+        ],
+        overview: ['Prehľad', 'Overview'],
     },
     party: {
         supportedCandidates: ['Podporení kandidáti', 'Supported Candidates'],
@@ -1597,6 +1613,10 @@ export const labels = {
             totalCandidateDisclaimer: [
                 'Súčet výdavkov na politickú reklamu na sociálnych sieťach platformy Meta. Započítane sú všetky profily kandidáta, ktorých výdavky od 1. novembra 2023 alebo týždňové výdavky od začiatku kampane 9. januára 2024 presiahli 100 €.',
                 'Sum of advertising expenses on social networks of Meta. Includes Meta profiles of the candidate whose advertising expenses from November 1, 2023 or weekly expenses from the beginning of campaign on January 9, 2024 exceeded 100 €',
+            ],
+            totalPartyDisclaimer: [
+                'Súčet výdavkov na politickú reklamu na sociálnych sieťach platformy Meta. Započítané sú všetky profily strany, ktorých týždňové výdavky od začiatku kampane 10. februára 2024 presiahli 100 €.',
+                'Sum of advertising expenses on social networks of Meta. Includes Meta profiles of the party whose weekly advertising expenses from the beginning of campaign on February 10, 2024 exceeded 100 €',
             ],
         },
         noAccounts: [
