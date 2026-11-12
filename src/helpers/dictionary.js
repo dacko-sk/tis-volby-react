@@ -2,7 +2,6 @@ import { labels as landingLabels } from './dictionary-landing';
 import { labels as euroLabels } from './dictionary-euro-24';
 import { labels as presidentLabels } from './dictionary-prezident-24';
 import { labels as parlamentLabels } from './dictionary-23';
-import { labels as samospravaLabels } from './dictionary-municipal';
 import { getActiveSubsite, getCurrentLanguage, languages } from './languages';
 
 const deepMerge = (target, ...sources) => {
@@ -34,14 +33,7 @@ const deepMerge = (target, ...sources) => {
 
 // Deep merge all dictionaries
 export const labels = {};
-deepMerge(
-    labels,
-    euroLabels,
-    presidentLabels,
-    parlamentLabels,
-    samospravaLabels,
-    landingLabels
-);
+deepMerge(labels, euroLabels, presidentLabels, parlamentLabels, landingLabels);
 
 const labelPaths = new Map();
 const buildLabelPaths = (obj, currentPath = '') => {
@@ -175,6 +167,9 @@ const subsiteOverrides = {
         news: {
             latest: ['Najnovšie aktuality', 'Latest News (Slovak only)'],
             title: ['Aktuality', 'News\n(Slovak only)'],
+        },
+        search: {
+            results: ['Výsledky vyhľadávania výrazu', 'Search results for'],
         },
     },
 };
