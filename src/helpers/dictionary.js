@@ -1,7 +1,6 @@
 import { labels as landingLabels } from './dictionary-landing';
 import { labels as euroLabels } from './dictionary-euro-24';
 import { labels as presidentLabels } from './dictionary-prezident-24';
-import { labels as parlamentLabels } from './dictionary-23';
 import { getActiveSubsite, getCurrentLanguage, languages } from './languages';
 
 const deepMerge = (target, ...sources) => {
@@ -33,7 +32,7 @@ const deepMerge = (target, ...sources) => {
 
 // Deep merge all dictionaries
 export const labels = {};
-deepMerge(labels, euroLabels, presidentLabels, parlamentLabels, landingLabels);
+deepMerge(labels, euroLabels, presidentLabels, landingLabels);
 
 const labelPaths = new Map();
 const buildLabelPaths = (obj, currentPath = '') => {
