@@ -39,7 +39,7 @@ When adding a data-driven feature, check whether the numbers belong in a CSV (fu
 
 ### i18n / labels
 
-`src/helpers/dictionary.js` deep-merges per-subsite dictionaries (`dictionary-landing.js`, `dictionary-euro-24.js`, `dictionary-prezident-24.js`, `dictionary-23.js`, `dictionary-municipal.js`) into one `labels` tree, then builds a reverse path index so `t(labels.some.nested.key)` can resolve a label object back to its dotted path. Subsites can override a shared key with a more specific translation — check the relevant `dictionary-*.js` file, not just `dictionary.js`, when a label looks wrong for one subsite only.
+All labels live in one file, `src/helpers/dictionary.js`: a single `labels` tree (`[sk, en]` arrays), a reverse path index so `t(labels.some.nested.key)` can resolve a label object back to its dotted path, and `subsiteOverrides` — per-subsite replacements keyed by the same paths, applied by `t()` based on the active subsite. When a label must differ on one subsite, add it to `subsiteOverrides` rather than a new key. Overrides only apply through `t()`, not when a label array is read directly.
 
 ### Page structure convention
 
