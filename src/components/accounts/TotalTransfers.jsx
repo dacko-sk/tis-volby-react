@@ -45,11 +45,11 @@ function TotalTransfers({ direction = agk.outgoing, accountsFilter = null, title
 
         return (
             <HeroNumber
-                disclaimer={t(labels.account.finalReportDisclaimer)}
+                disclaimer={t(labels.accounts.finalReportDisclaimer)}
                 lastUpdate={getTimestampFromIsoDate(dates.monitoringEnd)}
                 loading={!sheetsData.loaded}
                 number={total}
-                title={title || t(labels.account.totalSpending)}
+                title={title || t(labels.accounts.totalSpending)}
             />
         );
     }
@@ -85,13 +85,13 @@ function TotalTransfers({ direction = agk.outgoing, accountsFilter = null, title
     }
 
     const defaultTitle = direction === agk.outgoing 
-        ? t(labels.account.totalSpending) 
-        : t(labels.account.totalIncomes);
+        ? t(labels.accounts.totalSpending) 
+        : t(labels.accounts.totalIncomes);
 
     return (
         <HeroNumber
             count={Object.keys(uniqueAccounts).length}
-            disclaimer={t(labels.account.totalDisclaimer)}
+            disclaimer={t(labels.accounts.totalDisclaimer)}
             lastUpdate={accountsData.lastUpdate ?? null}
             loading={!(accountsData.data ?? false)}
             number={total}

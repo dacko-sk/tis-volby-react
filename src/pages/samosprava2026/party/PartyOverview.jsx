@@ -41,7 +41,7 @@ function PartyOverview() {
 
     return (
         <div className="subpage">
-            <h2 className="mt-4 mb-3">{t(labels.account.info)}</h2>
+            <h2 className="mt-4 mb-3">{t(labels.accounts.campaignInfo)}</h2>
 
             <Table striped bordered responsive hover>
                 <tbody>

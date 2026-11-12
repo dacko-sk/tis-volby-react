@@ -13,7 +13,7 @@ import {
 } from './wp';
 
 export const labels = {
-    account: {
+    accounts: {
         allTransactions: [
             'Zobraziť všetky transakcie',
             'Show all transactions',
@@ -27,7 +27,7 @@ export const labels = {
             'Sum of spendings of all parties.',
         ],
         incomesAmount: ['Počet príjmov', 'Number of incomes'],
-        info: ['Detail účtu', 'Account details'],
+        campaignInfo: ['Detail účtu', 'Account details'],
         noData: [
             'Neevidujeme transparentný účet strany',
             'Transparent account of the party is unknown',
@@ -36,7 +36,6 @@ export const labels = {
             'Prehľad transakcií na transparentnom účte',
             'Transparent Account Transactions',
         ],
-        title: ['Transparentné účty', 'Transparent accounts'],
         totalDisclaimer: [
             'Súčet výdavkov na transparentných účtoch všetkých strán.',
             'Sum of spendings on accounts of all parties.',

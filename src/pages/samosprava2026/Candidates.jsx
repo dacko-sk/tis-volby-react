@@ -31,14 +31,14 @@ function Candidates() {
                     <TotalTransfers
                         accountsFilter={candidateAccounts}
                         direction={aggregatedKeys.incoming}
-                        title={t(labels.account.totalIncomesCandidates)}
+                        title={t(labels.accounts.totalIncomesCandidates)}
                     />
                 </Col>
                 <Col lg={6}>
                     <TotalTransfers
                         accountsFilter={candidateAccounts}
                         direction={aggregatedKeys.outgoing}
-                        title={t(labels.account.totalSpendingCandidates)}
+                        title={t(labels.accounts.totalSpendingCandidates)}
                     />
                 </Col>
             </Row>

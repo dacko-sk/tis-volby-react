@@ -33,7 +33,7 @@ function PartyTransactions() {
 
     return (
         <div className="subpage">
-            <h2 className="mt-4 mb-3">{t(labels.account.info)}</h2>
+            <h2 className="mt-4 mb-3">{t(labels.accounts.campaignInfo)}</h2>
 
             <Table striped bordered responsive hover>
                 <tbody>
@@ -68,15 +68,15 @@ function PartyTransactions() {
                         <td>{currencyFormat(party.account?.[agk.outgoing])}</td>
                     </tr>
                     <tr>
-                        <td>{t(labels.account.balance)}</td>
+                        <td>{t(labels.accounts.balance)}</td>
                         <td>{currencyFormat(party.account?.[agk.balance])}</td>
                     </tr>
                     <tr>
-                        <td>{t(labels.account.incomesAmount)}</td>
+                        <td>{t(labels.accounts.incomesAmount)}</td>
                         <td>{party.account?.[agk.num_incoming]}</td>
                     </tr>
                     <tr>
-                        <td>{t(labels.account.expensesAmount)}</td>
+                        <td>{t(labels.accounts.expensesAmount)}</td>
                         <td>{party.account?.[agk.num_outgoing]}</td>
                     </tr>
                     <tr>

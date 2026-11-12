@@ -72,7 +72,7 @@ const subsiteOverrides = {
         candidates: {
             navTitle: ['Kandidáti', 'Candidates'],
         },
-        account: {
+        accounts: {
             totalSpending: [
                 'Celkové výdavky kandidátov',
                 'Total candidates spending',
@@ -121,7 +121,7 @@ const subsiteOverrides = {
             navTitle: ['Samosprávne voľby 2022', 'Municipal elections 2022'],
             pageTitle: ['Samosprávne\nvoľby 2022', 'Municipal\nelections 2022'],
         },
-        account: {
+        accounts: {
             totalSpending: [
                 'Celkové výdavky kandidátov',
                 'Total candidates spending',
@@ -134,7 +134,7 @@ const subsiteOverrides = {
             navTitle: ['Samosprávne voľby 2026', 'Municipal elections 2026'],
             pageTitle: ['Samosprávne\nvoľby 2026', 'Municipal\nelections 2026'],
         },
-        account: {
+        accounts: {
             totalIncomes: [
                 'Celkové príjmy kandidátov a strán',
                 'Total candidates and parties incomes',

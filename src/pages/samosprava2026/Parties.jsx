@@ -59,14 +59,14 @@ function Parties() {
                     <TotalTransfers
                         accountsFilter={subjectAccounts}
                         direction={aggregatedKeys.incoming}
-                        title={t(labels.account.totalIncomesParties)}
+                        title={t(labels.accounts.totalIncomesParties)}
                     />
                 </Col>
                 <Col lg={6}>
                     <TotalTransfers
                         accountsFilter={subjectAccounts}
                         direction={aggregatedKeys.outgoing}
-                        title={t(labels.account.totalSpendingParties)}
+                        title={t(labels.accounts.totalSpendingParties)}
                     />
                 </Col>
             </Row>

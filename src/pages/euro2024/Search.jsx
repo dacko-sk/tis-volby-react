@@ -166,7 +166,7 @@ function Search() {
                 </AlertWithIcon>
             )}
 
-            <h2 className="my-4">{t(labels.account.title)}</h2>
+            <h2 className="my-4">{t(labels.accounts.navTitle)}</h2>
             {accounts.length ? (
                 <Row className="tiles gx-4 gy-4">{accounts}</Row>
             ) : (

@@ -86,7 +86,7 @@ function PartyTransactions({
                 </Col>
                 <Col lg={6} className="text-center">
                     <div className="total-spending">
-                        <h2>{t(labels.account.partySpending)}</h2>
+                        <h2>{t(labels.accounts.partySpending)}</h2>
                         <p className="hero-number">
                             {currencyFormat(
                                 party[legacyAggregatedKeys.outgoing]
@@ -101,7 +101,7 @@ function PartyTransactions({
                             to={routes.party(party.slug, segments.TRANSACTIONS)}
                             variant="secondary"
                         >
-                            {t(labels.account.allTransactions)}
+                            {t(labels.accounts.allTransactions)}
                         </Button>
                     </div>
                 </Col>

@@ -61,7 +61,7 @@ function AccountTransactions({ pageSize = 25, accountData, candidate }) {
 
     const headers = [];
     allowedColumns.forEach((key) => {
-        headers.push(<th key={key}>{t(labels.account.tableCols[key])}</th>);
+        headers.push(<th key={key}>{t(labels.accounts.tableCols[key])}</th>);
     });
     const rows = [];
     for (
@@ -83,7 +83,7 @@ function AccountTransactions({ pageSize = 25, accountData, candidate }) {
 
     return (
         <div className="account-transactions">
-            <h2 className="mt-4 mb-3">{t(labels.account.overview)}</h2>
+            <h2 className="mt-4 mb-3">{t(labels.accounts.overview)}</h2>
             <Table striped bordered responsive hover id="acctount-table">
                 <thead>
                     <tr>{headers}</tr>
@@ -105,7 +105,7 @@ function AccountTransactions({ pageSize = 25, accountData, candidate }) {
                     target="_blank"
                     variant="secondary"
                 >
-                    {t(labels.account.download)}
+                    {t(labels.accounts.download)}
                 </Button>
             </div>
         </div>

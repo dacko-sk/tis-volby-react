@@ -17,7 +17,7 @@ function Parties() {
             <div className="tabs-scrollable mb-4">
                 <Nav variant="tabs">
                     <Nav.Link as={NavLink} to={routes.parties()} end>
-                        {t(labels.account.title)}
+                        {t(labels.accounts.navTitle)}
                     </Nav.Link>
                     <Nav.Link
                         as={NavLink}

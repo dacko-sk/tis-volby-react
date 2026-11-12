@@ -24,7 +24,7 @@ function CandidateOverview() {
         <div className="subpage">
             {candidate.account === false ? (
                 <AlertWithIcon className="my-4" variant="danger">
-                    {t(labels.account.noData)}
+                    {t(labels.accounts.noData)}
                 </AlertWithIcon>
             ) : (
                 <Row className="my-4">
@@ -57,7 +57,7 @@ function CandidateOverview() {
                     </Col>
                     <Col lg={6}>
                         <HeroNumber
-                            button={t(labels.account.allTransactions)}
+                            button={t(labels.accounts.allTransactions)}
                             className="mt-xxl-4"
                             lastUpdate={
                                 candidate.account?.[agk.timestamp] ?? null
@@ -68,7 +68,7 @@ function CandidateOverview() {
                             )}
                             loading={!(candidate.account ?? false)}
                             number={candidate.account?.[agk.outgoing]}
-                            title={t(labels.account.candidateSpending)}
+                            title={t(labels.accounts.candidateSpending)}
                         />
                     </Col>
                 </Row>

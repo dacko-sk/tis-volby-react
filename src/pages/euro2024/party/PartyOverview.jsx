@@ -24,7 +24,7 @@ function PartyOverview() {
         <div className="subpage">
             {party.account === false ? (
                 <AlertWithIcon className="my-4" variant="danger">
-                    {t(labels.account.noData)}
+                    {t(labels.accounts.noData)}
                 </AlertWithIcon>
             ) : (
                 <Row className="my-4">
@@ -81,7 +81,7 @@ function PartyOverview() {
                     </Col>
                     <Col lg={6}>
                         <HeroNumber
-                            button={t(labels.account.allTransactions)}
+                            button={t(labels.accounts.allTransactions)}
                             lastUpdate={party.account?.[agk.timestamp] ?? null}
                             link={routes.party(
                                 party.name,
@@ -89,7 +89,7 @@ function PartyOverview() {
                             )}
                             loading={!(party.account ?? false)}
                             number={party.account?.[agk.outgoing]}
-                            title={t(labels.account.partySpending)}
+                            title={t(labels.accounts.partySpending)}
                         />
                     </Col>
                 </Row>

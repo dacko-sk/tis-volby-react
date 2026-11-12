@@ -73,6 +73,52 @@ export const labels = {
                 'More results & advanced payments search',
             ],
         },
+        allTransactions: [
+            'Zobraziť všetky transakcie',
+            'Show all transactions',
+        ],
+        balance: ['Zostatok', 'Balance'],
+        download: ['Stiahnuť ako CSV', 'Download as CSV'],
+        expensesAmount: ['Počet výdavkov', 'Number of expenses'],
+        finalReportDisclaimer: [
+            'Súčet výdavkov všetkých strán podľa záverečných správ.',
+            'Sum of spendings of all parties.',
+        ],
+        incomesAmount: ['Počet príjmov', 'Number of incomes'],
+        campaignInfo: ['Informácie o kampani', 'Campaign details'],
+        overview: [
+            'Prehľad transakcií na transparentnom účte',
+            'Transparent Account Transactions',
+        ],
+        partySpending: ['Priebežné výdavky strany', 'Party spending'],
+        tableCols: {
+            [ak.account_name]: ['Názov účtu', 'Account name'],
+            [ak.date]: ['Dátum', 'Date'],
+            [ak.amount]: ['Suma', 'Amount'],
+            [ak.message]: ['Popis platby', 'Payment details'],
+            [ak.tx_type]: ['Druh platby', 'Type of payment'],
+            [ak.vs]: ['VS', 'Variabile symbol'],
+            [ak.ss]: ['ŠS', 'Specific symbol'],
+        },
+        totalDisclaimer: [
+            'Súčet výdavkov na všetkých transparentných účtoch politických strán.',
+            'Sum of spendings on accounts of all political parties.',
+        ],
+        totalSpending: ['Celkové výdavky strán', 'Total parties spending'],
+        totalIncomes: ['Celkové príjmy kandidátov', 'Total candidate incomes'],
+        totalIncomesParties: ['Celkové príjmy strán', 'Total parties incomes'],
+        totalSpendingParties: [
+            'Celkové výdavky strán',
+            'Total parties spending',
+        ],
+        totalIncomesCandidates: [
+            'Celkové príjmy kandidátov',
+            'Total candidates incomes',
+        ],
+        totalSpendingCandidates: [
+            'Celkové výdavky kandidátov',
+            'Total candidates spending',
+        ],
     },
     all: ['Zobraziť všetko', 'Show all'],
     analyses: {
@@ -1308,55 +1354,6 @@ export const labels = {
     type: ['Typ volieb', 'Type of elections'],
     usefulInfo: ['Užitočné informácie', 'Useful information'],
     webDev: ['Webové riešenie', 'Web development'],
-    account: {
-        allTransactions: [
-            'Zobraziť všetky transakcie',
-            'Show all transactions',
-        ],
-        balance: ['Zostatok', 'Balance'],
-        download: ['Stiahnuť ako CSV', 'Download as CSV'],
-        expensesAmount: ['Počet výdavkov', 'Number of expenses'],
-        finalReportDisclaimer: [
-            'Súčet výdavkov všetkých strán podľa záverečných správ.',
-            'Sum of spendings of all parties.',
-        ],
-        incomesAmount: ['Počet príjmov', 'Number of incomes'],
-        info: ['Informácie o kampani', 'Campaign details'],
-        overview: [
-            'Prehľad transakcií na transparentnom účte',
-            'Transparent Account Transactions',
-        ],
-        partySpending: ['Priebežné výdavky strany', 'Party spending'],
-        tableCols: {
-            [ak.account_name]: ['Názov účtu', 'Account name'],
-            [ak.date]: ['Dátum', 'Date'],
-            [ak.amount]: ['Suma', 'Amount'],
-            [ak.message]: ['Popis platby', 'Payment details'],
-            [ak.tx_type]: ['Druh platby', 'Type of payment'],
-            [ak.vs]: ['VS', 'Variabile symbol'],
-            [ak.ss]: ['ŠS', 'Specific symbol'],
-        },
-        title: ['Transparentné účty', 'Transparent accounts'],
-        totalDisclaimer: [
-            'Súčet výdavkov na všetkých transparentných účtoch politických strán.',
-            'Sum of spendings on accounts of all political parties.',
-        ],
-        totalSpending: ['Celkové výdavky strán', 'Total parties spending'],
-        totalIncomes: ['Celkové príjmy kandidátov', 'Total candidate incomes'],
-        totalIncomesParties: ['Celkové príjmy strán', 'Total parties incomes'],
-        totalSpendingParties: [
-            'Celkové výdavky strán',
-            'Total parties spending',
-        ],
-        totalIncomesCandidates: [
-            'Celkové príjmy kandidátov',
-            'Total candidates incomes',
-        ],
-        totalSpendingCandidates: [
-            'Celkové výdavky kandidátov',
-            'Total candidates spending',
-        ],
-    },
     ads: {
         amount: {
             accountsTitle: [
